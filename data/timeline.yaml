@@ -10,7 +10,7 @@ events:
     sponsored by SIG Apps and SIG Architecture. The working group is defining an open, objectively verifiable
     standard for how a workload should behave at runtime on Kubernetes, along with the upstream tooling that
     verifies it. Read more in the [announcement blog post](https://www.kubernetes.dev/blog/2026/10/27/announcing-workload-conformance-wg/).
-- date: 2025-06-01
+- date: 2025-06-12
   title: "Technical Lead, CNCF TAG Operational Resilience"
   organization: "Cloud Native Computing Foundation"
   icon: "/images/cncf.png"
@@ -99,7 +99,7 @@ events:
     Became chair of SIG Contributor Experience, focusing on improving the onboarding experience for new
     contributors and maintaining the health of the Kubernetes contributor community. This role involves creating
     programs, tools, and processes that make it easier for people to contribute to Kubernetes.
-- date: 2022-11-01
+- date: 2022-10-24
   title: "Kubernetes Contributor Award 2022"
   organization: "Kubernetes"
   icon: "/images/kubernetes.png"
@@ -131,7 +131,7 @@ events:
     Promoted to Senior Member of Technical Staff at VMware, recognizing my contributions to the Kubernetes
     Engineering efforts for Tanzu Kubernetes Grid, VMware's enterprise Kubernetes solution, in addition to my
     involvement in growing the team and mentoring junior engineers.
-- date: 2021-11-01
+- date: 2021-12-17
   title: "Kubernetes Contributor Award 2021"
   organization: "Kubernetes"
   icon: "/images/kubernetes.png"
