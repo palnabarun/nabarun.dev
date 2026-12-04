@@ -1,5 +1,15 @@
 ---
 events:
+- date: 2026-10-12
+  title: "Organizer, Kubernetes WG Workload Conformance"
+  organization: "Kubernetes"
+  icon: "/images/kubernetes.png"
+  description: |
+    [Proposed](https://github.com/kubernetes/community/pull/9139) and co-organize the
+    [Kubernetes Workload Conformance Working Group](https://www.kubernetes.dev/community/community-groups/wg/workload-conformance/),
+    sponsored by SIG Apps and SIG Architecture. The working group is defining an open, objectively verifiable
+    standard for how a workload should behave at runtime on Kubernetes, along with the upstream tooling that
+    verifies it. Read more in the [announcement blog post](https://www.kubernetes.dev/blog/2026/10/27/announcing-workload-conformance-wg/).
 - date: 2025-06-01
   title: "Technical Lead, CNCF TAG Operational Resilience"
   organization: "Cloud Native Computing Foundation"

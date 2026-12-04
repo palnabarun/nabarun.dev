@@ -9,6 +9,7 @@ Hi there! I'm Nabarun Pal ([he/him][pronoun]), a passionate distributed systems 
 - Technical Lead for CNCF Technical Advisory Group Operational Resilience
 - Chair of Kubernetes Special Interest Group Contributor Experience
 - Chair of PyCon India 2025
+- Organizer of Kubernetes Working Group Workload Conformance
 
 **Kubernetes Journey Highlights:**
 - **Elected member of the Kubernetes Steering Committee** (2022-2024)
