@@ -43,6 +43,14 @@ events:
     overseeing the event's organization, coordinating with speakers and sponsors, and ensuring a successful
     experience for attendees. The conference featured talks, workshops, and networking opportunities for Python
     enthusiasts from around the world.
+- date: 2023-11-27
+  title: "Program Committee Member, KubeCon + CloudNativeCon"
+  organization: "Cloud Native Computing Foundation"
+  icon: "/images/cncf.png"
+  description: |
+    Joined the program committee for KubeCon + CloudNativeCon, reviewing talk proposals and helping shape the
+    schedule for the flagship cloud native conferences. Served on the program committees for Europe 2024,
+    North America 2024, India 2024, India 2026, Japan 2026 and North America 2026.
 - date: 2023-11-22
   title: "Joined Broadcom through acquisition of VMware"
   organization: "Broadcom"

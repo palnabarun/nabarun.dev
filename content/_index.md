@@ -10,6 +10,7 @@ Hi there! I'm Nabarun Pal ([he/him][pronoun]), a passionate distributed systems 
 - Chair of Kubernetes Special Interest Group Contributor Experience
 - Chair of PyCon India 2025
 - Organizer of Kubernetes Working Group Workload Conformance
+- Program Committee member for KubeCon + CloudNativeCon
 
 **Kubernetes Journey Highlights:**
 - **Elected member of the Kubernetes Steering Committee** (2022-2024)
