@@ -1,21 +1,67 @@
 ---
 talks:
+- date: 2026-11-11
+  title: "Validating Kubernetes Workloads: Checklists and Best Practices"
+  location: "KubeCon + CloudNativeCon North America 2026"
+  link: "https://kubecon-cloudnativecon-north-america-2026.sessionize.com/session/1374991"
+  recording: "https://www.youtube.com/watch?v=7WPiAxxHuFc"
+- date: 2026-11-11
+  title: "Kubernetes Workload Conformance & Building Secure AI Agents"
+  location: "Virtually Speaking, VMware Cloud Foundation"
+  recording: "https://www.youtube.com/watch?v=DhBTvCvl9lE"
+- date: 2026-11-10
+  title: "TAG Operational Resilience: Shaping the Future Through Initiatives"
+  location: "KubeCon + CloudNativeCon North America 2026"
+  link: "https://kubecon-cloudnativecon-north-america-2026.sessionize.com/session/1289629"
+  recording: "https://www.youtube.com/watch?v=XxzaPKjqECc"
+- date: 2026-11-10
+  title: "Kubernetes SIG ContribEx: Sub-Project and Governance Updates"
+  location: "KubeCon + CloudNativeCon North America 2026"
+  link: "https://kubecon-cloudnativecon-north-america-2026.sessionize.com/session/1289639"
+  recording: "https://www.youtube.com/watch?v=juQL4ElaeTs"
+- date: 2026-11-09
+  title: "Conformance for Workloads"
+  location: "LearnKube Day Salt Lake City 2026"
+  link: "https://learnkube.com/learnkube-day-salt-lake-city-2026"
+- date: 2026-11-09
+  title: "Inside the Kubernetes Community: Contributions, Mentorship, and Open Source"
+  location: "Virtually Speaking, VMware Cloud Foundation"
+  recording: "https://www.youtube.com/watch?v=stuxpNdwhR8"
+- date: 2026-08-22
+  title: "Panel: Future of Infrastructure: Role of Humans"
+  location: "Cloud Native Summit Kerala 2026"
+  link: "https://cnskerala.in"
+  recording: "https://www.youtube.com/watch?v=kBcayX0YHy8"
+- date: 2026-06-19
+  title: "Kubernetes Workload Resiliency in Action: Beyond Basics"
+  location: "KubeCon + CloudNativeCon India 2026"
+  link: "https://sched.co/2IW4o"
+  recording: "https://www.youtube.com/watch?v=LlR_WCn2jFQ"
+- date: 2026-06-19
+  title: "Inside Kubernetes SIG Contributor Experience (ContribEx)"
+  location: "KubeCon + CloudNativeCon India 2026"
+  link: "https://sched.co/2Iljl"
+  recording: "https://www.youtube.com/watch?v=Os-1EaFiKIM"
 - date: 2026-03-25
   title: "TAG Operational Resilience: Sustainability Month To Release Guidelines"
   location: "KubeCon + CloudNativeCon Europe 2026"
   link: "https://sched.co/2EF3x"
+  recording: "https://www.youtube.com/watch?v=cE-lBwHeb1I"
 - date: 2026-03-24
   title: "Policy Engines for Kubernetes: Picking One Without Losing Your Mind"
   location: "KubeCon + CloudNativeCon Europe 2026"
   link: "https://sched.co/2CW0S"
+  recording: "https://www.youtube.com/watch?v=y5rrfSZBm1A"
 - date: 2026-03-24
   title: "SIG Contributor Experience: Guiding Contributors Through the Project"
   location: "KubeCon + CloudNativeCon Europe 2026"
   link: "https://sched.co/2EF6T"
+  recording: "https://www.youtube.com/watch?v=QU1Ysn8QnEc"
 - date: 2026-03-22
   title: "Guidelines for Achieving Project Release Maturity"
   location: "Maintainer Summit Europe 2026"
   link: "https://sched.co/2EWhY"
+  recording: "https://www.youtube.com/watch?v=sNSK6IExIFI"
 - date: 2025-11-12
   title: "Building Resilient Cloud Native Infrastructure in the Second Decade"
   location: "KubeCon + CloudNativeCon North America 2025"
