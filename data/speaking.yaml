@@ -220,7 +220,6 @@ talks:
 - date: 2022-09-17
   title: "Package signing using sigstore"
   location: BangPypers
-  slides: "https://speakerdeck.com/palnabarun/package-signing-using-sigstore"
 - date: 2022-07-30
   title: ":star:Keynote:star: State of Kubernetes in 2022"
   location: Kubernetes Community Days Taiwan
@@ -250,17 +249,15 @@ talks:
 - date: 2021-09-11
   title: "Panel: Time for Asia - Community Governance Leadership Matters"
   location: "Open Infra Days Asia"
-  recording: "https://www.youtube.com/watch?v=yvPX7y4vQ54"
 - date: 2021-09-11
   title: "Exploring the Kubernetes Clients ecosystem"
   location: "Open Infra Days Asia"
-  recording: "https://www.youtube.com/watch?v=pV0JuUcThuM"
   slides: "https://speakerdeck.com/palnabarun/exploring-the-kubernetes-clients-ecosystem"
-- date: 2021-09-12
+- date: 2021-06-26
   title: "Understanding Kubernetes API Internals"
   location: "Kubernetes Community Days Bengaluru"
   slides: "https://speakerdeck.com/palnabarun/understanding-api-internals"
-  recording: "https://bit.ly/kcdblr-api-internals-video"
+  recording: "https://www.youtube.com/watch?v=J6zINhheMUo"
 - date: 2021-06-24
   title: "Kubernetes New Contributor Workshop"
   location: "Kubernetes Community Days Bengaluru"
@@ -269,7 +266,6 @@ talks:
   title: "First Commit with Nabarun Pal"
   location: "FOSS United"
   recording: "https://www.youtube.com/watch?v=8S5QRajPd-k"
-  event: "https://fossunited.org/first-commit/3"
 - date: 2021-05-20
   title: "What's new in Kubernetes 1.21"
   location: "Cloud Native Computing Foundation Webinar"
@@ -297,11 +293,6 @@ talks:
   slides: "https://speakerdeck.com/palnabarun/kubernetes-deployment-best-practices"
   location: PyCon India
   recording: "https://www.youtube.com/watch?v=o9NcWkhvLuA"
-- date: 2020-07-18
-  title: "What's new in Kubernetes 1.19"
-  slides: "https://www.nabarun.in/talk/2020/cncfwebinar"
-  location: CNCF Webinar
-  recording: "https://www.youtube.com/watch?v=To3noEuyynE"
 - date: 2020-09-19
   title: "The 12 Factor Snake"
   slides: "https://www.nabarun.in/talk/2020/pyconindia/12-factor-snake/"
@@ -315,6 +306,11 @@ talks:
   slides: "https://nabarun.in/talk/2020/timestechies"
   recording: "https://www.facebook.com/TimesTechies/recordings/2437736456525174/"
   location: "Times of India #TimesTechies Webinar"
+- date: 2020-07-18
+  title: "What's new in Kubernetes 1.19"
+  slides: "https://www.nabarun.in/talk/2020/cncfwebinar"
+  location: CNCF Webinar
+  recording: "https://www.youtube.com/watch?v=To3noEuyynE"
 - date: 2020-01-15
   title: The Kubernetes Client Universe
   location: Bangalore Kubernetes Meetup
