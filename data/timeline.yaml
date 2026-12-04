@@ -24,7 +24,7 @@ events:
   organization: "Broadcom"
   icon: "/images/broadcom.png"
   description: |
-    I moved to the [vSphere Kubernetes Distribution](https://www.vmware.com/docs/modern-applications-vmware-vsphere-kubernetes-service) Team at Broadcom, where I primarily work on making sure the
+    I moved to the [vSphere Kubernetes Distribution](https://www.vmware.com/products/cloud-infrastructure/vsphere-kubernetes-service) Team at Broadcom, where I primarily work on making sure the
     distribution is performant at scale and introducing cutting-edge Kubernetes features to the distribution and ensuring that vSphere remains a leading platform for
     running Kubernetes workloads. This role involves collaborating with various teams to integrate new features,
     addressing compatibility issues, and ensuring that the distribution meets the needs of enterprise users.
