@@ -219,17 +219,19 @@ events:
     Completed my Bachelor of Technology degree with a minor in Computer Science
     and major in Metallurgical and Materials Engineering from the Indian
     Institute of Technology, Roorkee, one of India's premier engineering institutions.
-# - date: 2017-08-15
-#   title: "First **International** Conference Talk Session - Building Camera Based Intelligent Applications"
-#   organization: "FOSSASIA Summit"
-#   icon: "/images/PyData.png"
-#   description: |
-#     As a student, I delivered my first conference talk at PyData Delhi, where I
-#     shared insights on building camera-based intelligent applications using Python.
-# - date: 2017-08-15
-#   title: "First Conference Talk Session - Building Camera Based Intelligent Applications"
-#   organization: "PyData Delhi"
-#   icon: "/images/PyData.png"
-#   description: |
-#     As a student, I delivered my first conference talk at PyData Delhi, where I
-#     shared insights on building camera-based intelligent applications using Python.
+- date: 2018-03-24
+  title: "First **International** Conference Talk Session - Building Microservices with firefly"
+  organization: "FOSSASIA Summit"
+  icon: "/images/fossasia.png"
+  description: |
+    As a final year student, I delivered my first talk at an international conference at the
+    [FOSSASIA Summit 2018](https://2018.fossasia.org/) in Singapore, where I introduced
+    [firefly](https://github.com/rorodata/firefly), an open source framework to deploy Python functions as web
+    services, and showed how to build microservices with it. [Watch the recording](https://www.youtube.com/watch?v=8ks9EOc9FPQ).
+- date: 2017-09-02
+  title: "First Conference Talk Session - Building Camera Based Intelligent Applications"
+  organization: "PyData Delhi"
+  icon: "/images/PyData.png"
+  description: |
+    As a student, I delivered my first conference talk at [PyData Delhi 2017](https://pydata.org/delhi2017/), where I
+    shared insights on building camera-based intelligent applications using Python.
