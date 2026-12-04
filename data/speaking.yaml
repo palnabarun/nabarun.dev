@@ -20,22 +20,27 @@ talks:
   title: "Building Resilient Cloud Native Infrastructure in the Second Decade"
   location: "KubeCon + CloudNativeCon North America 2025"
   link: "https://sched.co/27kZv"
+  recording: "https://www.youtube.com/watch?v=I7TuNNsJSZc"
 - date: 2025-11-11
   title: "Contributing To Kubernetes in an Age of AI"
   location: "KubeCon + CloudNativeCon North America 2025"
   link: "https://sched.co/27NmV"
+  recording: "https://www.youtube.com/watch?v=f_HhK9crJp0"
 - date: 2025-11-11
   title: "Kubernetes and etcd: Common Pitfalls and How To Avoid Them"
   location: "KubeCon + CloudNativeCon North America 2025"
   link: "https://sched.co/27FWl"
+  recording: "https://www.youtube.com/watch?v=wj9UQDcRSWA"
 - date: 2025-08-07
   title: "Kubernetes Steering Committee - Navigating the Tides of the Kubernetes Ocean"
   location: "KubeCon + CloudNativeCon India 2025"
   link: "https://sched.co/23Eux"
+  recording: "https://www.youtube.com/watch?v=Hh18Ao3tcWQ"
 - date: 2025-08-06
   title: "Kubernetes SIG Contributor Experience: A Look Back, a Step Forward"
   location: "KubeCon + CloudNativeCon India 2025"
   link: "https://sched.co/23Euc"
+  recording: "https://www.youtube.com/watch?v=DuqaGeuARnQ"
 - date: 2025-08-06
   title: "BoF: Open Source in Kubernetes in the UK and India"
   location: "KubeCon + CloudNativeCon India 2025"
@@ -44,26 +49,32 @@ talks:
   title: "Contributing To Kubernetes in Its Second Decade - How ContribEx Enhances the Journey!"
   location: "KubeCon + CloudNativeCon Europe 2025"
   link: "https://sched.co/1td1K"
+  recording: "https://www.youtube.com/watch?v=ksKOPx99rIE"
 - date: 2025-04-03
   title: "Extending Kubernetes Resource Model (KRM) Beyond Kubernetes Workloads"
   location: "KubeCon + CloudNativeCon Europe 2025"
   link: "https://sched.co/1txAB"
+  recording: "https://www.youtube.com/watch?v=y0JgZ-hQ-Bo"
 - date: 2025-04-02
   title: "Tutorial: Exploring Multi-Tenant Kubernetes APIs and Controllers With Kcp"
   location: "KubeCon + CloudNativeCon Europe 2025"
   link: "https://sched.co/1tx6b"
+  recording: "https://www.youtube.com/watch?v=Fb_3dWJdY9I"
 - date: 2024-12-12
   title: "Contributing to Kubernetes in Its Second Decade - How ContribEx Enhances the Journey!"
   location: "KubeCon + CloudNativeCon India 2024"
   link: "https://sched.co/1mpDm"
+  recording: "https://www.youtube.com/watch?v=nlL9xppFLbo"
 - date: 2024-12-12
   title: ":star:Keynote:star: Unity in Diversity: Making Cloud Native Ubiquitous"
   location: "KubeCon + CloudNativeCon India 2024"
   link: "https://sched.co/1r7T6"
+  recording: "https://www.youtube.com/watch?v=zJ5XLkWifkA"
 - date: 2024-11-15
   title: "Contributing to Kubernetes in Its Second Decade - SIG ContribEx Style!"
   location: "KubeCon + CloudNativeCon North America 2024"
   link: "https://sched.co/1hoy3"
+  recording: "https://www.youtube.com/watch?v=qt9fYGpSfNQ"
 - date: 2024-11-13
   title: "Beyond 'Can You Mentor Me?' - Crafting the Contribution Ladder"
   location: "KubeCon + CloudNativeCon North America 2024"
@@ -81,20 +92,24 @@ talks:
   title: "Contributing to Kubernetes in Its Second Decade - SIG ContribEx Style!"
   location: "KubeCon + CloudNativeCon Europe 2024"
   link: "https://sched.co/1Yhgm"
+  recording: "https://www.youtube.com/watch?v=hdUgGBWUtLo"
 - date: 2024-03-20
   title: "Kubernetes Steering Committee: Genesis, Bootstrap, Now & Future"
   location: "KubeCon + CloudNativeCon Europe 2024"
   link: "https://sched.co/1YhgX"
+  recording: "https://www.youtube.com/watch?v=fpviPf264p4"
 - date: 2023-12-08
   title: "Kubernetes - The Universal Control Plane"
   location: KubeDay India 2023
   slides: "https://speakerdeck.com/palnabarun/kubernetes-the-universal-control-plane"
   link: "https://sched.co/1T73u"
+  recording: "https://www.youtube.com/watch?v=aCJjomqanFY"
 - date: 2023-11-09
   title: "Learnings from Sustainably Steering the Kubernetes Project"
   location: "KubeCon + CloudNativeCon North America 2023"
   slides: "https://speakerdeck.com/palnabarun/learnings-from-sustainably-steering-the-kubernetes-project"
   link: "https://sched.co/1R2vZ"
+  recording: "https://www.youtube.com/watch?v=t085cGQ2dsY"
 - date: 2023-11-09
   title: "The Eight Fallacies of Distributed Cloud Native Communities"
   location: "KubeCon + CloudNativeCon North America 2023"
