@@ -13,4 +13,4 @@ Fret not, I'll try to make up for the lost time by doubling my commitment in Jan
 
 Wish you all a very happy December! :tada:
 
-PS: Stay tuned to the [RSS feed](//nabarun.dev/index.xml)! There are many articles which are languishing in my drafts, I may publish a few of them.
+PS: Stay tuned to the [RSS feed](/index.xml)! There are many articles which are languishing in my drafts, I may publish a few of them.
