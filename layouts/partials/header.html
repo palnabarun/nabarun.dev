@@ -2,8 +2,11 @@
   <a href="{{ .Site.Home.RelPermalink }}">
   {{ if (isset .Site.Params "gravatar") }}
     <div id="logo" style="background-image: url(https://www.gravatar.com/avatar/{{ md5 .Site.Params.gravatar }}?s=100&d=identicon)"></div>
+  {{ else if .Site.Params.logo }}
+    <div id="logo" style="background-image: url({{ .Site.Params.logo | relURL }})"></div>
   {{ else }}
-    <div id="logo" style="background-image: url({{ .Site.Params.logo | default "images/logo.png" | relURL }})"></div>
+    {{ $portrait := (resources.Get "images/logo.png").Fill "150x150 webp q88" }}
+    <img id="logo" src="{{ $portrait.RelPermalink }}" width="50" height="50" alt="">
   {{ end}}
   <div id="title">
     <h1>{{ .Site.Title }}</h1>

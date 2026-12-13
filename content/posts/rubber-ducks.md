@@ -19,7 +19,7 @@ I learned about the **Rubber Duck** debugging paradigm when reading [The Pragmat
 
 Obviously you can't have someone with you all the time to just listen to you. And here comes the importance of inanimate objects that can't speak. They are the ideal ones that you can explain your problem to. There are some positive effects like they won't ever judge you, they are always with you no matter what happens. Having said all that, I want to introduce you to my rubber ducks:
 
-![My rubber ducks](/images/rubber-ducks.jpg)
+![Goldie, Zee, Captain Kube and Phippy lined up on my desk](/images/rubber-ducks.jpg)
 
 In the front row is Goldie, then Zee, then Captain Kube and the tall bloke is Phippy. The whole gang is known as [Phippy and Friends][phippy]. They are always on my table looking over me and listen to me whenever I want to speak to them. I know it's a bit intimidating someone looking at you all the time, but eventually you get along with them. :wink:
 
