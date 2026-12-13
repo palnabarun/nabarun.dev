@@ -5,7 +5,7 @@
 {{- end -}}
 {{- $candidates := slice -}}
 {{- if and $image (ne $image.MediaType.SubType "svg") (ge $image.Width 1440) -}}
-  {{- $widths := slice 480 720 1440 -}}
+  {{- $widths := slice 480 720 832 1440 -}}
   {{- if eq $src "/images/toi2023.jpg" -}}
     {{- $widths = slice 480 720 -}}
   {{- end -}}
@@ -18,5 +18,5 @@
 <img src="{{ $src }}" alt="{{ .PlainText }}"
   {{- with .Title }} title="{{ . }}"{{ end }}
   {{- if and $image (ne $image.MediaType.SubType "svg") }} width="{{ $image.Width }}" height="{{ $image.Height }}"{{ end }}
-  {{- with $candidates }} srcset="{{ delimit . ", " }}" sizes="(max-width: 736px) calc(100vw - 32px), 704px"{{ end }}
+  {{- with $candidates }} srcset="{{ delimit . ", " }}" sizes="{{ if $.Page.IsHome }}auto, {{ end }}(max-width: 480px) calc(100vw - 2rem), (max-width: 56rem) calc(100vw - 4rem), 52rem"{{ end }}
   {{- if ne .Page.Section "setup" }} loading="lazy"{{ end }}>
