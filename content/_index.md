@@ -1,5 +1,6 @@
 ---
 title: Nabarun Pal
+description: "Nabarun Pal is a Principal Engineer at VMware by Broadcom. He builds Kubernetes distributions and control planes and contributes to open source."
 ---
 
 Hi there! I'm Nabarun Pal ([he/him][pronoun]), a passionate distributed systems engineer and open source contributor.

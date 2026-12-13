@@ -1,5 +1,7 @@
 ---
 title: Contact
+type: contact
+description: "How to reach Nabarun Pal for speaking invitations, open source questions and mentoring enquiries by email or on Kubernetes Slack."
 rss_ignore: true
 ---
 

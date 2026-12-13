@@ -1,5 +1,6 @@
 ---
 title: Gaming Setup
+description: "My gaming PC parts list, including the RTX 3080, displays, storage and peripherals, plus the consoles I play on."
 ---
 
 ![My gaming PC and three monitors under purple lighting](/images/setup.jpeg)

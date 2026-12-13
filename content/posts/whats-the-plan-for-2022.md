@@ -1,5 +1,6 @@
 ---
 title: "What's the plan for 2022?"
+description: "My plans for 2022 after moving back to Agartala: taking breaks, running more and making time for family, friends and travel."
 date: 2022-01-03T21:32:11+05:30
 ---
 

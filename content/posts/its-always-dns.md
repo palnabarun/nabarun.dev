@@ -1,5 +1,7 @@
 ---
 title: "It's always DNS!"
+description: "How a PostgreSQL connection failure in Airflow led me to a CoreDNS forwarding loop in a local Kubernetes cluster."
+lastmod: 2026-12-13
 date: 2020-06-30
 tags: ["devops", "kubernetes", "coredns", "kind", "debugging", "dns"]
 ---

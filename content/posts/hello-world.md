@@ -1,5 +1,6 @@
 ---
 title: "Hello World"
+description: "My first post about starting a blog during lockdown to document what I learn and build."
 date: 2020-06-20
 tags: ["random"]
 ---

@@ -1,5 +1,6 @@
 ---
 title: Coffee
+description: "How I went from instant coffee to Blue Tokai beans, a kitchen strainer and a Hario pour-over dripper."
 rss_ignore: true
 ---
 

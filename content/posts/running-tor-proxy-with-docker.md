@@ -1,5 +1,7 @@
 ---
 title: "Running Tor Proxy with Docker"
+description: "A 2020 experiment with Tor on Arch Linux and Docker, with updated notes on port exposure and the limits of proxy privacy."
+lastmod: 2026-12-13
 date: 2020-07-05T15:45:06+05:30
 tags: ["tor", "docker", "opsec", "privacy"]
 favorite: true

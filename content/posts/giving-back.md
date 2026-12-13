@@ -1,5 +1,7 @@
 ---
 title: "Giving Back"
+description: "Why I decided to spend four hours a week mentoring people interested in open source in 2021."
+lastmod: 2026-12-13
 date: 2021-07-18T12:40:50+05:30
 ---
 

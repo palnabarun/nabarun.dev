@@ -1,5 +1,6 @@
 ---
 title: Homelab
+description: "My Raspberry Pi 3 homelab experiments with NixOS and plans for Tailscale, compute nodes and backup storage."
 ---
 
 I started prototyping my homelab services on a Raspberry Pi 3 and experimenting with NixOS for configuration management.
