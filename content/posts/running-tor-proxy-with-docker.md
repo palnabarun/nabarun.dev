@@ -5,13 +5,15 @@ tags: ["tor", "docker", "opsec", "privacy"]
 favorite: true
 ---
 
+> **Update (December 2026):** This post documents a 2020 experiment. The package versions, build log and image size are historical. I've corrected the Docker example to publish the port only on the host's loopback interface. See [Docker's port publishing documentation](https://docs.docker.com/engine/network/port-publishing/) for version-specific limitations.
+
 Today I was testing [dns-tor-proxy][dns-tor-proxy] which required a SOCKS5 Tor proxy and realized I never ran a Tor service on my current machine. I use [Tor browser][tor-browser] almost daily for browsing websites I have absolutely no trust on, but not the standalone Tor proxy. In this article, I will try to set one up using the system package as well as inside a Docker container.
 
 ## What is a Tor proxy?
 
-A Tor proxy is a SOCKS5 proxy which routes your traffic through the Tor network. The Tor network ensures that any traffic originating from inside the network gets routed through atleast 3 random relays before exiting through the exit node.
+A Tor SOCKS5 proxy routes connections from applications configured to use it through the Tor network.
 
-It helps you to anonymize traffic, block trackers and, prevent surveillance amongst other benefits. If you are wondering who should use Tor, the answer is every person who cares about their privacy. You can read more about the architecture [here][tor-architecture].
+Using a proxy alone doesn't block trackers or prevent a site from recognizing your account, cookies or browser fingerprint. Applications may also resolve names locally. Read more about [how Tor works][tor-architecture].
 
 ## Arch Linux
 
@@ -33,7 +35,7 @@ We see above that installing `tor` through `pacman` set up the systemd service a
 
 ## Debian/Ubuntu
 
-The packages in the Debian ecosystem are often outdated. To get the latest version, one almost always needs to add third-party package repositories. I am not going into detail how to install Tor in that ecosystem, since there are a **lot** of distribution/version combinations. The steps are well detailed in the official Tor installation [docs][tor-debian-install].
+For distribution-specific instructions, see the [Tor Project's installation guide][tor-debian-install].
 
 ## Docker
 
@@ -45,7 +47,7 @@ Let's start with the Tor configuration,
 SocksPort 0.0.0.0:9050
 ```
 
-The above should get one started with the defaults. Feel free to change the port to whatever you like. The address being listened should be `0.0.0.0` as we would be accessing the server from outside the docker container.
+This listens on all interfaces **inside the container**. The host binding below is separate. Other containers on the same Docker network may still reach this listener.
 
 ```dockerfile
 # set alpine as the base image of the Dockerfile
@@ -69,7 +71,7 @@ ENTRYPOINT ["tor"]
 CMD ["-f", "/etc/tor/torrc"]
 ```
 
-Let's build the image now.
+The original build used a different final instruction. Here's the build command and an excerpt from that run:
 
 ```shell
 $ docker build -t palnabarun/tor .
@@ -89,10 +91,7 @@ Step 5/6 : USER tor
  ---> Running in aa0553be76dc
 Removing intermediate container aa0553be76dc
  ---> d763c1181285
-Step 6/6 : ENTRYPOINT ["tor"]
- ---> Running in 97fd7f9ee693
-Removing intermediate container 97fd7f9ee693
- ---> 13c889f5b018
+...
 Successfully built 13c889f5b018
 Successfully tagged palnabarun/tor:latest
 ```
@@ -113,15 +112,11 @@ $ docker run \
     --rm \
     --detach \
     --name tor \
-    --publish 9050:9050 \ # change the port to whatever you put in the torrc
+    --publish 127.0.0.1:9050:9050 \
     palnabarun/tor
-aef03d84628b
-
-$ docker ps | grep tor
-aef03d84628b    palnabarun/tor  "tor"   31 seconds ago  Up 30 seconds   0.0.0.0:9050->9050/tcp  tor
 ```
 
-After sometime the Tor proxy will succesfully establish a Tor circuit and it will be ready to use.
+The proxy needs time to establish a Tor circuit before it can handle requests.
 
 The Tor config and Dockerfile can be found [here][github-repo] and there is a ready to consume image on [Docker Hub][dockerhub-repo]
 
@@ -154,14 +149,14 @@ The very same proxy can be used in your browser by going to the Network Settings
 If you are like me who cherishes reading RFCs, check out the following links
 
 - [The original Tor design](https://svn-archive.torproject.org/svn/projects/design-paper/tor-design.pdf)
-- [Tor v3 onion services protocol](https://gitweb.torproject.org/torspec.git/tree/rend-spec-v3.txt)
+- [Tor v3 onion services protocol](https://spec.torproject.org/rend-spec/index.html)
 
 
 [dns-tor-proxy]: https://github.com/kushaldas/dns-tor-proxy
 [tor-about]: https://www.torproject.org/about/history/
 [tor-architecture]: https://2019.www.torproject.org/about/overview.html.en#thesolution
 [tor-browser]: https://www.torproject.org/
-[tor-debian-install]: https://2019.www.torproject.org/docs/debian.html.en
+[tor-debian-install]: https://support.torproject.org/little-t-tor/getting-started/
 [tor-donate]: https://donate.torproject.org/
 [alpine]: https://alpinelinux.org/
 [github-repo]: https://github.com/palnabarun/tor-docker
