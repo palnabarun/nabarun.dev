@@ -7,7 +7,7 @@ rss_ignore: true
 
 - *General enquiries:* hey [at] nabarun [dot] dev
 - *Twitter:* [@theonlynabarun](//twitter.com/theonlynabarun)
-- *Slack*: `palnabarun` on [slack.k8s.io](//slack.k8s.io)
+- *Slack*: `palnabarun` on [slack.k8s.io](https://slack.k8s.io)
 
 ## Speaking
 

@@ -1,0 +1,64 @@
+name: Check links
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Install Hugo Extended and Lychee
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 -o hugo.tar.gz https://github.com/gohugoio/hugo/releases/download/v0.146.5/hugo_extended_0.146.5_linux-amd64.tar.gz
+          curl -fsSL --retry 3 -o lychee.tar.gz https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz
+          echo 'eb89d48b2eb4645b8fe1c80b01845504eaa8f074a38122fc8b860edfa71d15f1  hugo.tar.gz' | sha256sum -c -
+          echo '1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a  lychee.tar.gz' | sha256sum -c -
+          tar xzf hugo.tar.gz hugo
+          tar xzf lychee.tar.gz --strip-components=1 lychee-x86_64-unknown-linux-gnu/lychee
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - run: make build
+
+      - name: Check local links and anchors
+        run: |
+          lychee --offline --no-progress --root-dir "$PWD/site" \
+            --remap "^https://nabarun[.]dev/ file://$PWD/site/" \
+            --index-files index.html --include-fragments \
+            --format markdown 'site/**/*.html' | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+
+      - name: Check external links
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          status=0
+          lychee --root-dir "$PWD/site" --scheme http --scheme https \
+            --exclude '^https://nabarun[.]dev/' --no-progress \
+            --max-retries 1 --max-concurrency 6 --timeout 15 \
+            --format json --output external.json 'site/**/*.html' || status=$?
+          # Exit 2 means link errors. Keep other checker failures fatal.
+          if (( status != 0 && status != 2 )); then exit "$status"; fi
+          jq -r '
+            "## External links: \(.successful) successful, \(.errors) errors, \(.timeouts) timeouts",
+            ((.error_map, .timeout_map) | to_entries[] |
+              .key as $page | .value[] |
+              (if (.status.code == 403 or .status.code == 429) then "Restricted" else "Failed" end) as $label |
+              "- \($label): `\($page)` → `\(.url)` (\(.status.text))")
+          ' external.json | tee -a "$GITHUB_STEP_SUMMARY"
+          jq -e '.successful > 0 and .timeouts == 0 and
+            .errors == ([.error_map[][] | select(.status.code == 403 or .status.code == 429)] | length)
+          ' external.json
