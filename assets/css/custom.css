@@ -31,7 +31,7 @@ body.max-width {
   min-height: 0;
 }
 
-.post .content > :first-child, #about > :first-child {
+.post .content > :first-child {
   margin-top: 0;
 }
 
@@ -53,11 +53,76 @@ blockquote {
   color: var(--accent);
 }
 
-.site #about .icon {
-  display: inline-grid;
-  place-items: center;
-  min-width: 40px;
-  min-height: 40px;
+.site .home-lead {
+  margin-top: 0;
+  max-width: 34ch;
+  font-size: clamp(1.2rem, 4vw, 1.4rem);
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.home-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem 2rem;
+  margin-block: 1.25rem;
+}
+
+.home-highlights section {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  border-top: 1px solid var(--line);
+}
+
+.home-highlights h2 {
+  font-size: 1.125rem;
+  margin: 0.85rem 0 0;
+}
+
+.home-highlights section > a {
+  margin-top: auto;
+}
+
+.home-personal {
+  display: grid;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+@media (min-width: 740px) {
+  .home-personal {
+    grid-template-columns: 1.25fr 1fr;
+    gap: 2rem;
+  }
+}
+
+.home-personal img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.home-personal p:last-child {
+  margin-bottom: 0;
+}
+
+.home-personal p:first-child {
+  margin-top: 0;
+  font: 0.8125rem/1.6 var(--mono);
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  font: 0.875rem/2.9 var(--mono);
+}
+
+.site .home-links a {
+  color: var(--secondary);
 }
 
 :focus-visible {
@@ -208,14 +273,6 @@ main ul, main ol {
 
 main li + li {
   margin-top: 0.125rem;
-}
-
-#about p:has(+ ul) {
-  margin-bottom: 0;
-}
-
-#about ul {
-  margin-top: 0.25rem;
 }
 
 .selections {
