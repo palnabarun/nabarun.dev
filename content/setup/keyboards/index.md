@@ -1,14 +1,16 @@
 ---
 title: Keyboards
-description: "Compare the switches and keycaps on my MonsGeek M1 at home and Ikki68 Aurora R2 at the office."
+description: "My mechanical keyboards: a MonsGeek M1 at home, a Keychron K2 Pro at work and the Ikki68 Aurora R2 I used at the office."
+lastmod: 2026-12-13
 ---
 
-I've built most of my mechanical keyboards myself. The two prebuilt ones have hot-swap sockets.
+I use a **MonsGeek M1** at [my desk at home](/setup/) and a **Keychron K2 Pro** at the office. The K2 Pro took the place of my Ikki68 Aurora R2 at work.
 
-These are my two main builds:
+I've built most of my mechanical keyboards myself. The two I bought prebuilt have hot-swap sockets, so I can change the switches without soldering.
 
-| Component | Home | Office |
+## Two of my builds
+
+| Board | Switches | Keycaps |
 | --- | --- | --- |
-| Board | MonsGeek M1 | Ikki68 Aurora R2 |
-| Switches | Boba U4T | Glorious Panda |
-| Keycaps | ePBT Kavala | Mixed set |
+| MonsGeek M1 | Boba U4T | ePBT Kavala |
+| Ikki68 Aurora R2 | Glorious Panda | Mixed set |
