@@ -1,19 +1,20 @@
 {{ define "main" }}
-<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
-  <div class="content" itemprop="articleBody">
+<article class="post" itemscope itemtype="https://schema.org/ProfilePage">
+  <div class="content" itemprop="mainEntity" itemscope itemtype="https://schema.org/Person">
+    <meta itemprop="name" content="{{ .Site.Title }}">
+    <link itemprop="url" href="{{ .Site.Home.Permalink }}">
     {{ .Content }}
 
     <div class="timeline">
       {{ range .Site.Data.timeline.events }}
       <div class="timeline-entry">
         <div class="timeline-icon">
-          <img src="{{ .icon }}" alt="{{ .title }}" />
+          <img src="{{ .icon }}" alt="" loading="lazy" width="32" height="32">
         </div>
         <div class="timeline-date">{{ dateFormat "January 2006" .date }}</div>
         <div class="timeline-title">{{ .title | markdownify }}</div>
-        <!-- <div class="timeline-org">{{ .organization }}</div> -->
         <div class="timeline-description">
-          {{ .description | markdownify }}
+          {{ $.RenderString .description }}
         </div>
       </div>
       {{ end }}
