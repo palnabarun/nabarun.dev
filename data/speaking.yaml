@@ -243,7 +243,7 @@ talks:
   title: "Workshop: Making your Python applications Kubernetes Native"
   location: "PyCon India 2021"
 - date: 2021-09-12
-  title: "What it takes to contributes to OSS"
+  title: "What it takes to contribute to OSS"
   location: "The Fast Tracked Programmer Mentoring Series"
   recording: "https://www.youtube.com/watch?v=HEhBqI_FCw4"
 - date: 2021-09-11
@@ -278,7 +278,6 @@ talks:
 - date: 2021-03-20
   title: "Live Fireside Chat: Contributing to Kubernetes"
   slides: "https://www.nabarun.in/talk/2021/kubesummit/contributing-101/"
-  recording: "https://developer.ibm.com/conferences/kubesummit/fireside-day2/"
   location: KubeSummit 2021
 - date: 2021-02-20
   title: "Workshop: Contributing to Kubernetes 101"
@@ -293,6 +292,12 @@ talks:
   slides: "https://speakerdeck.com/palnabarun/kubernetes-deployment-best-practices"
   location: PyCon India
   recording: "https://www.youtube.com/watch?v=o9NcWkhvLuA"
+- date: 2020-09-25
+  title: "What's new in Kubernetes 1.19"
+  slides: "https://www.nabarun.in/talk/2020/cncfwebinar"
+  location: CNCF Webinar
+  link: "https://www.cncf.io/webinars/kubernetes-1-19/"
+  recording: "https://www.youtube.com/watch?v=To3noEuyynE"
 - date: 2020-09-19
   title: "The 12 Factor Snake"
   slides: "https://www.nabarun.in/talk/2020/pyconindia/12-factor-snake/"
@@ -304,13 +309,7 @@ talks:
 - date: 2020-08-15
   title: "Python: A language impacting every sphere of life!"
   slides: "https://nabarun.in/talk/2020/timestechies"
-  recording: "https://www.facebook.com/TimesTechies/recordings/2437736456525174/"
   location: "Times of India #TimesTechies Webinar"
-- date: 2020-07-18
-  title: "What's new in Kubernetes 1.19"
-  slides: "https://www.nabarun.in/talk/2020/cncfwebinar"
-  location: CNCF Webinar
-  recording: "https://www.youtube.com/watch?v=To3noEuyynE"
 - date: 2020-01-15
   title: The Kubernetes Client Universe
   location: Bangalore Kubernetes Meetup
@@ -319,7 +318,7 @@ talks:
   title: "Making Lambda simpler for data scientists"
   slides: "https://speakerdeck.com/palnabarun/making-lambda-simpler-for-data-scientists"
   location: AWS Community Day Bengaluru
-- date: 2018-04-15
+- date: 2018-03-24
   title: "Building Microservices with firefly"
   slides: "https://nabarun.in/talk/2018/fossasiasummit"
   location: FOSSAsia Summit
@@ -329,7 +328,7 @@ talks:
   slides: "https://nabarun.in/talk/2017/pyconindia"
   location: PyCon India
   recording: "https://www.youtube.com/watch?v=ih4tm6jE0Pc"
-- date: 2017-08-15
+- date: 2017-09-02
   title: "Building Camera Based Intelligent Applications"
   slides: "https://speakerdeck.com/palnabarun/building-camera-based-intelligent-applications"
   location: PyData Delhi
