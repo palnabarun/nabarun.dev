@@ -1,0 +1,2 @@
+{{- $names := dict "coredns" "CoreDNS" "devops" "DevOps" "dns" "DNS" "kind" "kind" "open-source" "Open Source" "opsec" "OPSEC" -}}
+{{- return (index $names .Data.Term | default .Title) -}}
