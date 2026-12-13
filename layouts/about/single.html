@@ -5,20 +5,35 @@
     <link itemprop="url" href="{{ .Site.Home.Permalink }}">
     {{ .Content }}
 
-    <ol class="timeline" role="list">
-      {{ range .Site.Data.timeline.events }}
-      <li class="timeline-entry">
-        <div class="timeline-icon">
-          <img src="{{ .icon }}" alt="" loading="lazy" width="32" height="32">
-        </div>
-        <div class="timeline-date">{{ dateFormat "January 2006" .date }}</div>
-        <h2 class="timeline-title">{{ .title | markdownify }}</h2>
-        <div class="timeline-description">
-          {{ $.RenderString .description }}
-        </div>
-      </li>
-      {{ end }}
-    </ol>
+    {{ $years := slice }}
+    {{ $events := newScratch }}
+    {{ range sort .Site.Data.timeline.events "date" "desc" }}
+      {{ $year := dateFormat "2006" .date }}
+      {{ if not ($events.Get $year) }}{{ $years = $years | append $year }}{{ end }}
+      {{ $events.Add $year (slice .) }}
+    {{ end }}
+
+    <h2>By year</h2>
+    {{ range $index, $year := $years }}
+      {{ $entries := $events.Get $year }}
+      <details class="timeline-year"{{ if eq $index 0 }} open{{ end }}>
+        <summary>{{ $year }} · {{ (index $entries 0).title | markdownify | plainify }}{{ if gt (len $entries) 1 }} + {{ sub (len $entries) 1 }} more{{ end }}</summary>
+        <ol class="timeline" role="list">
+          {{ range $entries }}
+          <li class="timeline-entry">
+            <div class="timeline-icon">
+              <img src="{{ .icon }}" alt="" loading="lazy" width="32" height="32">
+            </div>
+            <div class="timeline-date">{{ dateFormat "January 2006" .date }}</div>
+            <h3 class="timeline-title">{{ .title | markdownify }}</h3>
+            <div class="timeline-description">
+              {{ $.RenderString .description }}
+            </div>
+          </li>
+          {{ end }}
+        </ol>
+      </details>
+    {{ end }}
   </div>
 </article>
 {{ end }}
