@@ -5,20 +5,20 @@
     <link itemprop="url" href="{{ .Site.Home.Permalink }}">
     {{ .Content }}
 
-    <div class="timeline">
+    <ol class="timeline" role="list">
       {{ range .Site.Data.timeline.events }}
-      <div class="timeline-entry">
+      <li class="timeline-entry">
         <div class="timeline-icon">
           <img src="{{ .icon }}" alt="" loading="lazy" width="32" height="32">
         </div>
         <div class="timeline-date">{{ dateFormat "January 2006" .date }}</div>
-        <div class="timeline-title">{{ .title | markdownify }}</div>
+        <h2 class="timeline-title">{{ .title | markdownify }}</h2>
         <div class="timeline-description">
           {{ $.RenderString .description }}
         </div>
-      </div>
+      </li>
       {{ end }}
-    </div>
+    </ol>
   </div>
 </article>
 {{ end }}
