@@ -1,0 +1,8 @@
+<h2>Selected writing</h2>
+<ul class="selections">
+  {{ range (site.GetPage "/posts").Params.selected }}
+    {{ with site.GetPage . }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ .Description }}</li>
+    {{ end }}
+  {{ end }}
+</ul>

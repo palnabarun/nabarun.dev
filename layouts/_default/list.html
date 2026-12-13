@@ -6,6 +6,11 @@
   </article>
 {{ end }}
 {{ if not (.Param "disablePostList") }}
+{{ if and .IsSection (eq .Section site.Params.mainSection) }}
+  <p><a href="/tags/">Browse by topic</a> · {{ with site.Home.OutputFormats.Get "RSS" }}<a href="{{ .RelPermalink }}">Subscribe via RSS</a>{{ end }}</p>
+  {{ partial "selected-writing.html" . }}
+  <h2>All articles</h2>
+{{ end }}
 <div id="archive">
   {{ range .Paginator.Pages.GroupByDate "2006" }}
     <h2>{{ .Key }}</h2>
