@@ -2,6 +2,8 @@ baseURL: "https://nabarun.dev/"
 languageCode: "en-us"
 title: "Nabarun Pal"
 theme: "cactus"
+taxonomies:
+  tag: tags
 pygmentsUseClasses: false
 pygmentsCodefences: true
 pygmentsStyle: monokai
@@ -29,8 +31,6 @@ params:
       link: https://twitter.com/theonlynabarun
     - name: LinkedIn
       link: https://linkedin.com/in/palnabarun
-  taxonomies:
-    tags: tags
   css:
     - css/custom.css
   # analytics:

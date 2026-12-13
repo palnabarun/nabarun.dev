@@ -1,5 +1,6 @@
 ---
 title: Setup
+outputs: [HTML]
 params:
     disablePostList: true
 ---
