@@ -214,6 +214,15 @@ main li + li {
   margin-top: 0.25rem;
 }
 
+.selections {
+  list-style: none;
+  padding: 0;
+}
+
+.selections li + li {
+  margin-top: 0.625rem;
+}
+
 #archive .post-list .post-item {
   margin: 0 0 0.375rem;
 }
