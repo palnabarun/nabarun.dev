@@ -97,6 +97,7 @@
 
     .year-header {
         display: block;
+        scroll-margin-top: 3rem;
         color: #cc2a41;
         letter-spacing: 0.01em;
         font-weight: 700;
@@ -107,6 +108,16 @@
         color: #666;
         font-size: 0.6em;
         font-weight: 400;
+    }
+
+    @media (max-width: 700px) {
+        .years {
+            position: static;
+        }
+
+        .year-header {
+            scroll-margin-top: 0.5rem;
+        }
     }
 
     @media (max-width: 480px) {
