@@ -9,7 +9,7 @@ favorite: true
 
 During this period last year, I got interested in how a new Kubernetes version is released and what goes on behind it. After some searching, I found that all of the process and the roles are well documented in the [Release Team Role Handbooks][rt-handbooks].
 
-![rt-handbooks-repo][rt-handbooks-repo]
+![Kubernetes release team handbooks organized by role on GitHub][rt-handbooks-repo]
 
 I read through all of them to understand the process, why there are so many roles and what responsibilities each team is entrusted with. All of that sounded pretty interesting to me. All the teams did an amazing work and were equally crucial for the well functioning of a Kubernetes Release cycle. I got specifically interested with the Enhancements and CI Signal teams. I started to dig how can I lend my hand to the efforts.
 
@@ -25,7 +25,7 @@ Turns out it requires a **marginal amount of effort**, **bucket loads of curiosi
 
 I took the initiative and filled the form with my interests and thoughts. And few days later I, along with other shadows, was welcomed by [MrBobbyTables][bob] to my first involvement with the Release Team. :tada:
 
-![1.17 Introduction](/images/rt/1.17-intro.png)
+![Bob welcoming the Kubernetes 1.17 release team on Slack](/images/rt/1.17-intro.png)
 
 The next few months were just like a roller coaster ride. The team that I was shadowing for was the Enhancements Team and our work was to shepherd features for the Kubernetes release and maintain the status of [Kubernetes Enhancements Proposals][k/enhancements], aka, KEP(s).
 
@@ -47,7 +47,7 @@ We released `Kubernetes 1.17 : The Chillest Release` (Yes! That is the release t
 
 The whole team became akin to a family for me spending all that effort into ensuring a smooth release. We, the Enhancements Team ([Bob][bob], [Jeremy][jeremy], Anna, [Kristin][kristin]), even got together at KubeCon San Diego to meet up physically.
 
-![1.17-rt-meet](/images/rt/1.17-rt-meet.jpg)
+![The Kubernetes 1.17 Enhancements team at KubeCon San Diego](/images/rt/1.17-rt-meet.jpg)
 
 ## The Next Steps
 
@@ -59,7 +59,7 @@ This release cycle was mostly the same for me other than I was a bit more involv
 
 Aaaaaand after a splendid 1.18, [Jeremy][jeremy] nominated me to be the Enhancements Lead for Kubernetes 1.19 Release Team. I was stoked to get the opportunity and at the same time scared if I can do full justice to the responsibility bestowed upon me. The knowledge of the role while working with [Bob][bob] and [Jeremy][jeremy] in the previous release teams gave me the confidence that I can fulfill the responsibilities of the role.
 
-[![1.19 Nomination](/images/rt/1.19-nomination.png)](https://github.com/kubernetes/sig-release/issues/1031)
+[![Jeremy nominating me as Enhancements Lead for Kubernetes 1.19](/images/rt/1.19-nomination.png)](https://github.com/kubernetes/sig-release/issues/1031)
 
 This release cycle eventually became special in many ways. We were hit by a deadly pandemic which changed a lot of things in our life. The release cycle was extended to 5 months instead of the usual 12 weeks cadence. The pandemic and various other factors shaved off quite a bit of the usual bandwidth the community had previously. These times were very crucial for the whole world and the team didn't want to put undue additional pressure on the amazing contributors that we have.
 
@@ -71,11 +71,11 @@ With that, my watch ended over the Release Enhancements Team and it was time to 
 
 I was very happy to nominate [Kirsten][kirsten] to succeed me as the next Enhancements Lead of the Release Team. :tada:
 
-[![1.20 Nomination](/images/rt/1.20-nomination.png)](https://github.com/kubernetes/sig-release/issues/1185)
+[![My nomination of Kirsten as Enhancements Lead for Kubernetes 1.20](/images/rt/1.20-nomination.png)](https://github.com/kubernetes/sig-release/issues/1185)
 
 Along with that it was time for me to graduate to my next role. I look forward to working with [Jeremy][jeremy], Savitha and Daniel for Kubernetes 1.20. I will be shadowing the Release Lead for Kubernetes 1.20. :sunglasses:
 
-[![1.20 Onboarding](/images/rt/1.20-onboarding.png)](https://github.com/kubernetes/sig-release/issues/1201)
+[![GitHub issue requesting access for the Kubernetes 1.20 release leads](/images/rt/1.20-onboarding.png)](https://github.com/kubernetes/sig-release/issues/1201)
 
 
 ## How can you get involved? :raised_hands:

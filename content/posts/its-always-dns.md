@@ -55,7 +55,7 @@ debug ~ $ dig naba.run
 
 I could reach the pod IP directly, so I focused on name resolution next. That test alone didn't rule out problems with Service routing. It's always DNS, right? :wink:
 
-![It's always DNS](/images/its-always-dns.png)
+![A haiku: It's not DNS. There's no way it's DNS. It was DNS.](/images/its-always-dns.png)
 > Image Source: https://www.reddit.com/r/sysadmin/comments/34ag51/its_always_dns/
 
 Looking at the CoreDNS pods, it was pretty evident that they are erroring out and something wrong is happening.
