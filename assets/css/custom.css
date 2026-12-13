@@ -10,6 +10,10 @@ body {
   font: 1.0625rem/1.55 system-ui, sans-serif;
 }
 
+body.max-width {
+  max-width: 56rem;
+}
+
 .site {
   padding-block: 2rem 1rem;
   overflow-wrap: anywhere;
