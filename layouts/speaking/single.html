@@ -22,34 +22,26 @@
     }
 
     .talk-location {
+        display: flex;
+        align-items: center;
+        gap: 0.25rem;
         color: #666;
         font-style: italic;
         font-size: 0.9375rem;
     }
 
-    .talk-metadata {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin-top: 0.25rem;
-    }
-
-    .site .talk-metadata a {
-        display: inline-flex;
-        align-items: center;
-        min-height: 40px;
-        border: 1px solid #666;
-        border-radius: 3px;
-        padding: 0 0.75rem;
-        font-size: 0.875rem;
+    .site .talk-location a {
+        display: grid;
+        place-items: center;
+        flex: 0 0 2rem;
+        height: 2rem;
+        font-size: 1rem;
         text-decoration: none;
-        color: #666;
+        color: var(--secondary);
     }
 
-    .site .talk-metadata a:hover {
-        background-color: var(--accent);
-        color: #fafafa;
-        border-color: #cc2a41;
+    .site .talk-location a:hover {
+        color: var(--accent);
     }
 
     .years {
@@ -156,18 +148,18 @@
                         <div class="talk-date">{{ dateFormat "Jan 02, 2006" .date }}</div>
                     </div>
                     <div class="talk-location">
-                        {{ .location }}
-                    </div>
-                    {{ if or .slides .recording }}
-                    <div class="talk-metadata">
+                        <span>{{ .location }}</span>
                         {{ if .slides }}
-                        <a href="{{ .slides }}" aria-label="Slides: {{ .title | emojify }}, {{ .location }}">Slides</a>
+                        <a href="{{ .slides }}" title="Slides" aria-label="Slides: {{ .title | emojify }}, {{ .location }}">
+                            <i class="fas fa-file-powerpoint" aria-hidden="true"></i>
+                        </a>
                         {{ end }}
                         {{ if .recording }}
-                        <a href="{{ .recording }}" aria-label="Recording: {{ .title | emojify }}, {{ .location }}">Recording</a>
+                        <a href="{{ .recording }}" title="Recording" aria-label="Recording: {{ .title | emojify }}, {{ .location }}">
+                            <i class="fas fa-play-circle" aria-hidden="true"></i>
+                        </a>
                         {{ end }}
                     </div>
-                    {{ end }}
                 </div>
                 {{ end }}
             {{ end }}
