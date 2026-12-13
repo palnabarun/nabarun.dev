@@ -6,9 +6,14 @@ rss_ignore: true
 ---
 
 - *General enquiries:* hey [at] nabarun [dot] dev
-- *Open source and speaking invitations:* foss [at] nabarun [dot] dev
 - *Twitter:* [@theonlynabarun](//twitter.com/theonlynabarun)
 - *Slack*: `palnabarun` on [slack.k8s.io](//slack.k8s.io)
+
+## Speaking
+
+For open source questions and speaking invitations, email **foss [at] nabarun [dot] dev**. For events, please include the date, location or time zone, audience and session format.
+
+[Browse my talks and recordings](/speaking/)
 
 ## Mentoring
 
