@@ -1,10 +1,17 @@
 ---
 title: Homelab
-description: "My Raspberry Pi 3 homelab experiments with NixOS and plans for Tailscale, compute nodes and backup storage."
+description: "My homelab runs on a Dell Inspiron Micro PC and a six-drive Unraid NAS, with Tailscale for remote access."
+lastmod: 2026-12-13
 ---
 
-I started prototyping my homelab services on a Raspberry Pi 3 and experimenting with NixOS for configuration management.
+My homelab started on a Raspberry Pi 3. I've since retired the Pi and split things between two machines.
 
-## Plans
+## Dell Inspiron Micro PC
 
-I'd like to try a few inexpensive machines as compute nodes and build a compact PC with enough storage for backups. The plan is to make all the services available over Tailscale and publish only a few on the web.
+This is where I experiment with NixOS and managing the machine's configuration in code.
+
+## Unraid NAS
+
+My NAS runs Unraid with six 4 TB drives. I use it to store my media, run Docker containers and host sandboxes for agents.
+
+I use Tailscale to reach my homelab when I'm away from home.

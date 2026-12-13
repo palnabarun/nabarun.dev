@@ -1,6 +1,7 @@
 ---
 title: Setup
-description: "The computers, keyboards and travel gear I use for work, open source and gaming, with details of my desk and homelab."
+description: "My desk, computers, keyboards and travel gear, plus my Bambu Lab P2S, gaming PC and homelab."
+lastmod: 2026-12-13
 outputs: [HTML]
 params:
     disablePostList: true
@@ -8,14 +9,22 @@ params:
 
 ![My desk with two landscape monitors, a portrait monitor and purple lighting](/images/setup.jpeg)
 
-I use a 16-inch MacBook Pro for personal and open source work and a 14-inch MacBook Pro for my day job. Both have the 2021 M1 Pro chip. I also have [a PC at home that I use mostly for gaming](/setup/gaming/). I travel with a 15-inch M3 MacBook Air.
+[Gaming PC](/setup/gaming/) · [Keyboards](/setup/keyboards/) · [Homelab](/setup/homelab/)
 
-I use an iPhone 12 as my personal phone and an iPhone 15 for work. My iPhone 15 Pro Max was my primary phone until I accidentally dropped it. :( I carry an old OnePlus 6T on [my backpacking trips](/trips/) for networks that don't support eSIMs.
+## At my desk
 
-I use an 11-inch M2 iPad Pro for reading and watching videos on the go. For music, I prefer either my Sony WH-1000XM5 or my second-generation AirPods Pro.
+For work, I use a 14-inch MacBook Pro with the M1 Pro chip. For personal projects and open source, I switch between a 16-inch M5 Pro MacBook Pro and a 15-inch M3 MacBook Air. My desktop PC is mostly for gaming.
 
-I use a MonsGeek M1 at home and an Ikki68 Aurora R2 at the office. You can find the switches and keycaps on [my keyboards page](/setup/keyboards/).
+I type on a MonsGeek M1 at home and a Keychron K2 Pro at the office. For music, I switch between my Sony WH-1000XM5 headphones and third-generation AirPods Pro.
 
-## Aspirations
+## 3D printing {#3d-printing}
 
-- [Home lab setup](/setup/homelab)
+I print with PLA and PETG on a Bambu Lab P2S with an AMS 2 Pro. I'd like to try TPU next for parts that need to flex.
+
+I design in Blender, sometimes using Claude to work with Blender through MCP. I use Bambu Studio to slice the models and send them to the printer.
+
+## On the road
+
+I take the MacBook Air on trips and use an 11-inch M2 iPad Pro for reading and watching videos. I also read on my XTEink X4 Pro when I'm on the go.
+
+My personal phone is an iPhone 17 Pro Max, and I use an iPhone 15 for work. On [backpacking trips](/trips/), I pack an old OnePlus 6T for networks that don't support eSIMs.

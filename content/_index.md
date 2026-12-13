@@ -25,4 +25,4 @@ highlights:
 
 I'm reading Philip Kiely's [*Inference Engineering*](https://www.baseten.co/inference-engineering/book/) to learn more about how inference engines work.
 
-Away from my desk, I like tinkering with my 3D printer, brewing [coffee](/pages/coffee/) and planning [my next trip](/trips/). I'm also learning to cook.
+Away from my desk, I like tinkering with my [3D printer](/setup/#3d-printing), brewing [coffee](/pages/coffee/) and planning [my next trip](/trips/). I'm also learning to cook.
