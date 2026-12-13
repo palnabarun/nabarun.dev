@@ -74,7 +74,7 @@ events:
   icon: "/images/vmware.png"
   description: |
     Promoted to Staff Engineer at VMware, recognizing my significant contributions to the Kubernetes Engineering
-    efforts. In addition, I moved to the Tanzu Application Engine Team to build scalable Kubernetes like control
+    efforts. In addition, I moved to the Tanzu Application Engine Team to build scalable Kubernetes-like control
     planes for the next generation of VMware's Kubernetes solutions. This role involves leading architectural
     decisions, mentoring junior engineers, and driving the technical direction of the team. I owned the
     API Machinery, Architecture, Code Organization, Scalability verticals of the product.
@@ -105,7 +105,7 @@ events:
   icon: "/images/kubernetes.png"
   description: |
     Received the [Kubernetes Contributor Award 2022](https://www.kubernetes.dev/community/awards/2022/)
-    for driving continuous improvement of community github administration.
+    for driving continuous improvement of community GitHub administration.
 - date: 2022-10-01
   title: "Elected member, Kubernetes Steering Committee"
   organization: "Kubernetes"
@@ -181,7 +181,7 @@ events:
   description: |
     Led and architected better infrastructure components and practices for a highly available SaaS BI
     platform ingesting billions of rows of data every day. I laid down a lot of the groundwork for the
-    infrastructure that is still in use today, including the migration to Infrastructure as a Code using
+    infrastructure that is still in use today, including the migration to infrastructure as code using
     Terraform and the adoption of various scalable technologies like Apache Ignite to introduce tiered
     caching, effectively saving 90% costs on cache. I worked on reducing the total infrastructure costs
     by half, leading to better business runway.
@@ -210,7 +210,7 @@ events:
     company since May 2017 as an intern and then as a part-time engineer in the infrastructure team.
     At Rorodata, I focused on building scalable data pipelines and infrastructure to support data-driven applications.
     I worked on a range of technologies, including but not limited to, Python, Kubernetes, and various
-    data processing frameworks. I was also one of the first full time engineers at the company.
+    data processing frameworks. I was also one of the first full-time engineers at the company.
 - date: 2018-04-18
   title: "Graduated with a Bachelor of Technology Degree, Indian Institute of Technology, Roorkee"
   organization: "Indian Institute of Technology, Roorkee"

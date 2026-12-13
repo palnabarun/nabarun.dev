@@ -2,9 +2,7 @@
 title: Trips
 ---
 
-Some of my notable trips across time.
-
-> Note: This page is still WIP. I plan to expand details of each of these trips as blog posts.
+Some of my favourite trips from 2018 to 2024.
 
 ## 2024
 
@@ -41,14 +39,6 @@ Some of my notable trips across time.
 - Spain
 - France
 
-## 2021
-
-:virus:
-
-## 2020
-
-:virus:
-
 ## 2019
 
 - USA
@@ -59,5 +49,3 @@ Some of my notable trips across time.
 - Singapore
 - Rishikesh, Uttarakhand, India
 - Shimla, Himachal Pradesh, India
-
-> Note: I will add trips from 2017 and before when I get to detailing them.
