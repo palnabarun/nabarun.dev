@@ -4,6 +4,8 @@ date: 2020-06-30
 tags: ["devops", "kubernetes", "coredns", "kind", "debugging", "dns"]
 ---
 
+> **Correction (December 2026):** This is a 2020 debugging account using kind, Kubernetes 1.15.7 and CoreDNS 1.3.1. The logs confirm a forwarding loop, but the node's resolver address alone doesn't establish the full path. I've corrected that explanation below.
+
 ## Context
 
 I was running [Airflow][airflow] inside a Kubernetes cluster but the Airflow pods were not able to connect with the PostgreSQL database running inside the cluster. The following was consistently seen in the Airflow logs, although the `postgres-airflow` service was up and running.
@@ -49,7 +51,7 @@ debug ~ $ dig naba.run
 ;; connection timed out; no servers could be reached
 ```
 
-Pinging the pod/service IP was working fine which meant issues with kube-proxy can be eliminated. The next thing came to my mind was DNS. It's always DNS right? :wink:
+I could reach the pod IP directly, so I focused on name resolution next. That test alone didn't rule out problems with Service routing. It's always DNS, right? :wink:
 
 ![It's always DNS](/images/its-always-dns.png)
 > Image Source: https://www.reddit.com/r/sysadmin/comments/34ag51/its_always_dns/
@@ -115,7 +117,7 @@ $ kubectl -n kube-system get deployments/coredns  -o yaml | grep "dnsPolicy"
       dnsPolicy: Default
 ```
 
-When `dnsPolicy` is set to `Default`, the containers use DNS configuration of the Kubernetes node they are sheduled to. KinD runs all the nodes as Docker containers. Let's see what's in there:
+With `dnsPolicy: Default`, the pod inherits the resolver configuration supplied by the kubelet, normally based on the node's DNS settings. In this kind cluster the nodes ran as Docker containers. Let's see what's in there:
 
 ```shell
 $ docker ps
@@ -129,9 +131,9 @@ nameserver 127.0.0.11
 options ndots:0
 ```
 
-The nameserver specified is a localhost loopback which is implying that the resolver for the hosts _aka Kubernetes node_ is CoreDNS itself. This creates a circular dependency in DNS resolution and that is caught by the CoreDNS loop plugin.
+`127.0.0.11` is the address of [Docker's embedded DNS resolver](https://docs.docker.com/engine/network/#dns-services) on a custom network. I read the node container's file, not the CoreDNS pod's. Loopback addresses are local to a network namespace, so this output doesn't tell us which resolver the pod reached. The `loop` plugin's log shows that its probe came back to CoreDNS. I didn't capture enough information to reconstruct every hop.
 
-I resorted to a quick fix by changing the recursive resolver used by CoreDNS to 8.8.8.8, by modifiying the Corefile as follows and restarting CoreDNS.
+As a temporary workaround in this test cluster, I changed the forwarder to `8.8.8.8` and restarted CoreDNS. This bypassed the original forwarding path. A public resolver won't know private DNS zones and may receive internal query names, so this isn't a general fix.
 
 ```text
  .:53 {
@@ -160,7 +162,7 @@ debug ~ # dig +short postgres-airflow.default.svc.cluster.local
 10.98.135.99
 ```
 
-Now, the fix I did is not the perfect one. Any new containers created by Kubernetes with `dnsPolicy: Default` will still face the same issue. The ideal way is to ask the resolver in the OS distribution used for nodes to not use localhost loopback for DNS resolution or use a custom resolver configuration and specifying the path to kubelet.
+That change affected CoreDNS only. Other pods with `dnsPolicy: Default` still inherited the original resolver configuration. For a lasting fix, check the resolver configuration the kubelet actually passes to pods and make sure the upstream servers are reachable from those pods without forwarding back to CoreDNS.
 
 ## Final Thoughts
 
