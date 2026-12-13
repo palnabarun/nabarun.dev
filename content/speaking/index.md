@@ -6,4 +6,6 @@ type: speaking
 rss_ignore: true
 ---
 
-I occasionally talk at conferences, meetups and mentor contributors on Open Source Software, Kubernetes, Python, Infrastructure, Go. This page lists the talks, workshops, podcasts that I did publicly.
+Since 2017, I've spoken at conferences and meetups about Kubernetes, distributed systems and open source. My talks range from debugging etcd to what it takes to lead a Kubernetes release and help new contributors get started.
+
+You'll find my talks, workshops, panels and podcast appearances below. [Invite me to speak at your event](/contact/#speaking).

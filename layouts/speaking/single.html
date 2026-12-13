@@ -1,7 +1,7 @@
 {{ define "main" }}
 <style>
     .talk {
-        margin-bottom: 0.875rem;
+        margin-bottom: 0.65rem;
         line-height: 1.4;
     }
 
@@ -12,12 +12,12 @@
     }
 
     .talk-title {
-        font-weight: 600;
+        font-weight: 500;
     }
 
     .talk-date {
         white-space: nowrap;
-        font-size: 0.875rem;
+        font-size: 0.8rem;
         color: var(--muted);
     }
 
@@ -26,7 +26,6 @@
         align-items: center;
         gap: 0.25rem;
         color: #666;
-        font-style: italic;
         font-size: 0.9375rem;
     }
 
@@ -44,63 +43,21 @@
         color: var(--accent);
     }
 
-    .years {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        gap: 0.35rem;
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        background-color: #fafafa;
-        border-bottom: 1px solid #eee;
-        padding: 0.25rem 0;
+    .talk-year {
+        border-top: 1px solid var(--line);
     }
 
-    .site .years a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 40px;
-        min-width: 44px;
-        border: 1px solid #cc2a41;
-        border-radius: 3px;
-        padding: 0.15rem 0.4rem;
-        font-size: 0.85rem;
-        text-decoration: none;
+    .talk-year summary {
+        line-height: 1.45;
+        padding: 0.7rem 0;
+    }
+
+    .talk-year summary:hover {
         color: var(--accent);
     }
 
-    .site .years a:hover {
-        background-color: var(--accent);
-        color: #fafafa;
-    }
-
-    .year-jump {
-        margin-right: 0.5rem;
-    }
-
-    .year-header {
-        scroll-margin-top: 4.5rem;
-        color: var(--accent);
-        margin-bottom: 0.625rem;
-    }
-
-    .year-count {
-        color: #666;
-        font-size: 0.6em;
-        font-weight: 400;
-    }
-
-    @media (max-width: 46rem) {
-        .years {
-            position: static;
-        }
-
-        .year-header {
-            scroll-margin-top: 0.5rem;
-        }
+    .talk-year [id] {
+        scroll-margin-top: 3rem;
     }
 
     @media (max-width: 480px) {
@@ -114,30 +71,19 @@
         {{ .Content }}
 
         {{ $years := slice }}
-        {{ range .Site.Data.speaking.talks }}
-            {{ $years = $years | append (dateFormat "2006" .date) }}
+        {{ $talks := newScratch }}
+        {{ range sort .Site.Data.speaking.talks "date" "desc" }}
+            {{ $year := dateFormat "2006" .date }}
+            {{ if not ($talks.Get $year) }}{{ $years = $years | append $year }}{{ end }}
+            {{ $talks.Add $year (slice .) }}
         {{ end }}
 
-        <nav class="years" aria-label="Talks by year">
-        <span class="year-jump">Jump to: </span>
-        {{ range uniq $years }}
-            <a href="#{{ . }}">{{ . }}</a>
-        {{ end }}
-        </nav>
-
-
-        {{ range uniq $years }}
-        {{ $year := . }}
-        {{ $count := 0 }}
-        {{ range $.Site.Data.speaking.talks }}
-            {{ if eq $year (dateFormat "2006" .date) }}{{ $count = add $count 1 }}{{ end }}
-        {{ end }}
-        <h2 class="year-header" id="{{ $year }}">
-            {{ $year }} <span class="year-count">({{ $count }})</span>
-        </h2>
-
-            {{ range $.Site.Data.speaking.talks }}
-                {{ if eq $year (dateFormat "2006" .date) }}
+        {{ range $index, $year := $years }}
+        {{ $entries := $talks.Get $year }}
+        <details class="talk-year"{{ if eq $index 0 }} open{{ end }}>
+            <summary>{{ $year }} · {{ len $entries }} {{ if eq (len $entries) 1 }}talk{{ else }}talks{{ end }}</summary>
+            <div id="{{ $year }}">
+                {{ range $entries }}
                 <div class="talk">
                     <div class="talk-header">
                         {{ if .link }}
@@ -162,7 +108,8 @@
                     </div>
                 </div>
                 {{ end }}
-            {{ end }}
+            </div>
+        </details>
         {{ end }}
     </div>
 </article>
