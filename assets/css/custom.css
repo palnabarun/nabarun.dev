@@ -76,7 +76,7 @@ blockquote {
 }
 
 .site-header, .site-footer, h1, h2, h3, th, .meta,
-.post-navigation, summary, .timeline-date, .talk-date, .years {
+.post-navigation, summary, .timeline-date, .talk-date {
   font-family: var(--mono);
 }
 
