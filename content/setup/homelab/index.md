@@ -2,12 +2,8 @@
 title: Homelab
 ---
 
-Currently I am prototyping all Homelab services on a Raspberry Pi 3 and playing around with NixOS for configuration management. Plan is to run a few services behind a Tailscale network and expose all services internally to the Tailscale network and some public facing services on the web.
+I started prototyping my homelab services on a Raspberry Pi 3 and experimenting with NixOS for configuration management.
 
-## TODO
+## Plans
 
-- Learn NixOS.
-- Buy cheap commodity hardware to run computer nodes for fun
-- Build a mini-ITX or similar form factor PC with decent enough compute and high amounts of storage
-- Run services to enhance life
-- Run backup services
+I'd like to try a few inexpensive machines as compute nodes and build a compact PC with enough storage for backups. The plan is to make all the services available over Tailscale and publish only a few on the web.
