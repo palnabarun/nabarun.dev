@@ -5,15 +5,15 @@ params:
     disablePostList: true
 ---
 
-![setup](/images/setup.jpeg)
+![My desk with two landscape monitors, a portrait monitor and purple lighting](/images/setup.jpeg)
 
-My main workstations are a Macbook Pro 16" for my Open Source and Personal work and a Macbook Pro 14" for my dayjob related activities. Both are based on the M1 Pro chipset from 2021. I also have [a PC at home which I almost solely use for gaming](/setup/gaming). I do use a Macbook Air M3 15" while traveling.
+I use a 16-inch MacBook Pro for personal and open source work and a 14-inch MacBook Pro for my day job. Both have the 2021 M1 Pro chip. I also have [a PC at home that I use mostly for gaming](/setup/gaming/). I travel with a 15-inch M3 MacBook Air.
 
-My primary mobile computing device is a iPhone 12 and a iPhone 15 for day-job related activities. I also own an iPhone 15 Pro Max which was my primary phone until I accidentally dropped it. :( I carry an old OnePlus 6T on [my backpacking trips](/trips) to have support for networks which don't provide an eSIM.
+I use an iPhone 12 as my personal phone and an iPhone 15 for work. My iPhone 15 Pro Max was my primary phone until I accidentally dropped it. :( I carry an old OnePlus 6T on [my backpacking trips](/trips/) for networks that don't support eSIMs.
 
-I own an iPad Pro 11" M2 for reading and consuming video content on the go and while I am traveling. For listening to music, I prefer either my Sony WH-1000XM5 or Apple Airpods Pro Gen 2.
+I use an 11-inch M2 iPad Pro for reading and watching videos on the go. For music, I prefer either my Sony WH-1000XM5 or my second-generation AirPods Pro.
 
-I am also [a mechanical keyboard enthusiast](/setup/keyboards) and own multiple keyboards which I built/assembled on my own. Currently I am using a Monsgeek M1 with ePBT Kavala keycaps and Boba U4T switches at home and a Ikki68 Aurora R2 with a mix of Glorious Panda and some random keycaps at office.
+I use a MonsGeek M1 at home and an Ikki68 Aurora R2 at the office. You can find the switches and keycaps on [my keyboards page](/setup/keyboards/).
 
 ## Aspirations
 
