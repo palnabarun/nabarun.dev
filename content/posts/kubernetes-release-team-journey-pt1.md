@@ -1,5 +1,6 @@
 ---
 title: "My journey in the Kubernetes Release Team: Part 1"
+lastmod: 2026-12-13
 date: 2020-09-10T08:58:41+05:30
 description: "My learnings from working on the Kubernetes Release Team and leading the enhancements vertical"
 tags: ["kubernetes", "open-source", "community"]

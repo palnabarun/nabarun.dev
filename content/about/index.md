@@ -1,5 +1,7 @@
 ---
 title: "About"
+description: "Follow Nabarun Pal's journey from his first Kubernetes contribution to leading the 1.21 release and serving on the Kubernetes Steering Committee."
+lastmod: 2026-12-13
 date: 2025-01-06
 layout: "about"
 ---

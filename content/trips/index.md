@@ -1,5 +1,6 @@
 ---
 title: Trips
+description: "A travel log of my trips from 2018 to 2024, from Rishikesh and Singapore to Uzbekistan, Malta and Munnar."
 ---
 
 Some of my favourite trips from 2018 to 2024.

@@ -1,5 +1,6 @@
 ---
 title: Setup
+description: "The computers, keyboards and travel gear I use for work, open source and gaming, with details of my desk and homelab."
 outputs: [HTML]
 params:
     disablePostList: true

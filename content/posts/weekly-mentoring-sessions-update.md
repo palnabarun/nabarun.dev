@@ -1,5 +1,7 @@
 ---
 title: "Update: Weekly Mentoring Sessions"
+description: "A November 2021 update after more than 30 mentoring conversations, with a link to current availability."
+lastmod: 2026-12-13
 date: 2021-11-27T05:25:34+05:30
 ---
 

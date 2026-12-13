@@ -1,5 +1,6 @@
 ---
 title: "Rubber Ducks: My trusted companions"
+description: "How explaining a problem to Goldie, Zee, Captain Kube and Phippy helps me see what I missed while debugging."
 date: 2020-08-22T23:25:06+05:30
 tags: ["abstract", "thoughts"]
 favorite: true
