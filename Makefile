@@ -1,7 +1,11 @@
 .PHONY: serve build clean download-theme
 
 DESTINATION?=site
+ifeq ($(VERCEL_ENV),preview)
+BASE_URL?=https://$(VERCEL_URL)/
+else
 BASE_URL?=https://nabarun.dev
+endif
 
 serve:
 	hugo server
