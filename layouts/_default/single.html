@@ -1,0 +1,5 @@
+{{ define "main" }}
+<article class="post" itemscope itemtype="https://schema.org/{{ if eq .Type "contact" }}ContactPage{{ else }}WebPage{{ end }}">
+  <div class="content">{{ .Content }}</div>
+</article>
+{{ end }}

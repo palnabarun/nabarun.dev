@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div id="tag-cloud" itemscope itemtype="https://schema.org/CollectionPage">
+  <div class="tag-cloud-tags">
+    {{ $total := len .Site.RegularPages }}
+    {{ range .Data.Terms.Alphabetical }}
+      <a style="font-size: {{ add 0.8 (div (mul 15.0 .Count) $total) }}rem;" href="{{ .Page.RelPermalink }}">{{ partial "topic.html" .Page }}</a>
+    {{ end }}
+  </div>
+</div>
+{{ end }}
