@@ -1,0 +1,39 @@
+{{ define "main" }}
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+  <header>
+    <h1 itemprop="headline">{{ .Title }}</h1>
+    <div class="meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}" itemprop="datePublished">{{ .Date.Format "2 January 2006" }}</time>
+      {{ range .GetTerms "tags" }}
+        <a href="{{ .RelPermalink }}" rel="tag">#{{ partial "topic.html" . }}</a>
+      {{ end }}
+    </div>
+    {{ if .Fragments.Identifiers }}
+      <details class="post-contents">
+        <summary>On this page</summary>
+        {{ .TableOfContents }}
+      </details>
+    {{ end }}
+  </header>
+  <div class="content" itemprop="articleBody">{{ .Content }}</div>
+  <footer>
+    <details class="post-share">
+      <summary>Share this post</summary>
+      {{ partial "share.html" . }}
+    </details>
+    <nav class="post-navigation" aria-label="Article navigation">
+      {{ with .PrevInSection }}<a rel="prev" href="{{ .RelPermalink }}">Previous: {{ .Title }}</a>{{ end }}
+      {{ with .NextInSection }}<a rel="next" href="{{ .RelPermalink }}">Next: {{ .Title }}</a>{{ end }}
+      <a href="#main">Back to top</a>
+    </nav>
+  </footer>
+</article>
+{{ partial "comments.html" . }}
+{{ if not site.Params.disablecopy }}<script defer src="{{ "js/code-copy.js" | relURL }}"></script>{{ end }}
+{{ if .Param "mathjax" }}
+<script>
+  MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}, svg: {fontCache: 'global'}}
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+{{ end }}
+{{ end }}

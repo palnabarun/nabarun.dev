@@ -6,6 +6,8 @@ module:
   mounts:
     - source: static/images
       target: assets/images
+    - source: assets
+      target: assets
 taxonomies:
   tag: tags
 pygmentsUseClasses: false
@@ -59,7 +61,7 @@ menu:
     - name: Setup
       url: /setup
       weight: 4
-    - name: Blog
+    - name: Writing
       url: /posts
       weight: 5
     - name: Contact

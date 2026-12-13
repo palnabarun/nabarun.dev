@@ -1,0 +1,7 @@
+<footer class="site-footer">
+  <span>Copyright &copy; {{ now.Year }} {{ .Site.Title }}</span>
+  <nav aria-label="Footer">
+    {{ partial "menu-links.html" . }}
+    {{ with .Site.Home.OutputFormats.Get "RSS" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+  </nav>
+</footer>

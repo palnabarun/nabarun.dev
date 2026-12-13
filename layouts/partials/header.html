@@ -1,5 +1,5 @@
-<header id="header">
-  <a href="{{ .Site.Home.RelPermalink }}">
+<header class="site-header">
+  <a class="brand" href="{{ .Site.Home.RelPermalink }}">
   {{ if (isset .Site.Params "gravatar") }}
     <div id="logo" style="background-image: url(https://www.gravatar.com/avatar/{{ md5 .Site.Params.gravatar }}?s=100&d=identicon)"></div>
   {{ else if .Site.Params.logo }}
@@ -8,18 +8,10 @@
     {{ $portrait := (resources.Get "images/logo.png").Fill "150x150 webp q88" }}
     <img id="logo" src="{{ $portrait.RelPermalink }}" width="50" height="50" alt="">
   {{ end}}
-  <div id="title">
-    <h1>{{ .Site.Title }}</h1>
-  </div>
+    {{ if .IsHome }}<h1>{{ .Site.Title }}</h1>{{ else }}<span>{{ .Site.Title }}</span>{{ end }}
   </a>
-  <div id="nav">
-    <ul>
-      <li class="icon">
-        <a href="#" aria-label="Menu"><i class="fas fa-bars fa-2x" aria-hidden="true"></i></a>
-      </li>
-      {{ range .Site.Menus.main }}
-        <li><a href="{{ .URL }}">{{ .Name }}</a></li>
-      {{ end }}
-    </ul>
-  </div>
+  <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    {{ partial "menu-links.html" . }}
+  </nav>
 </header>

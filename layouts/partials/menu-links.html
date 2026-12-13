@@ -1,0 +1,8 @@
+{{- $current := strings.TrimSuffix "/" .RelPermalink -}}
+{{- $writing := printf "/%s" .Site.Params.mainSection -}}
+{{- range .Site.Menus.main -}}
+  {{- $path := strings.TrimSuffix "/" .URL -}}
+  {{- $child := and $path (hasPrefix $current (printf "%s/" $path)) -}}
+  {{- $topic := and (eq $path $writing) (in (slice "taxonomy" "term") $.Kind) -}}
+  <a href="{{ .URL }}"{{ if eq $current $path }} aria-current="page"{{ else if or $child $topic }} aria-current="location"{{ end }}>{{ .Name }}</a>
+{{- end -}}

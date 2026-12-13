@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ .Site.LanguageCode }}">
+{{ partial "head.html" . }}
+<body class="max-width mx-auto px3 ltr">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="content index site">
+    {{ partial "header.html" . }}
+    <main id="main" tabindex="-1">
+      {{ if and (not .IsHome) (not (and .IsPage (eq .Section .Site.Params.mainSection))) }}
+        <h1>
+          {{- if eq .Kind "term" }}Articles tagged {{ partial "topic.html" . }}
+          {{- else if eq .Kind "404" }}Page not found
+          {{- else }}{{ .Title }}{{ end -}}
+        </h1>
+      {{ end }}
+      {{ block "main" . }}{{ end }}
+    </main>
+    {{ partial "footer.html" . }}
+  </div>
+</body>
+</html>
