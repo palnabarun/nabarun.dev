@@ -1,52 +1,86 @@
 ---
 title: Trips
-description: "A travel log of my trips from 2018 to 2024, from Rishikesh and Singapore to Uzbekistan, Malta and Munnar."
+description: "I visited 30 countries before I turned 30. I'm now at 44, with a goal of visiting 100 before I turn 40."
+lastmod: 2026-12-13
 ---
 
-Some of my favourite trips from 2018 to 2024.
+I visited **30 countries before I turned 30**. I've now been to **44**, and my next goal is to visit **100 countries before I turn 40**.
 
-## 2024
+## Countries I've visited {#countries}
 
-- Munnar, Kerala, India
-- Malta
-- Vatican City
-- San Marino
-- Italy
-- Monaco
-- France
+- 🇦🇹 Austria
+- 🇦🇿 Azerbaijan
+- 🇧🇪 Belgium
+- 🇰🇭 Cambodia
+- 🇨🇿 Czechia
+- 🇩🇰 Denmark
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England
+- 🇪🇪 Estonia
+- 🇫🇮 Finland
+- 🇫🇷 France
+- 🇩🇪 Germany
+- 🇭🇺 Hungary
+- 🇮🇳 India
+- 🇮🇪 Ireland
+- 🇮🇹 Italy
+- 🇯🇵 Japan
+- 🇰🇿 Kazakhstan
+- 🇱🇻 Latvia
+- 🇱🇮 Liechtenstein
+- 🇱🇹 Lithuania
+- 🇱🇺 Luxembourg
+- 🇲🇾 Malaysia
+- 🇲🇹 Malta
+- 🇲🇨 Monaco
+- 🇳🇱 Netherlands
+- 🇴🇲 Oman
+- 🇵🇭 Philippines
+- 🇵🇱 Poland
+- 🇶🇦 Qatar
+- 🇸🇲 San Marino
+- 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland
+- 🇸🇬 Singapore
+- 🇸🇰 Slovakia
+- 🇪🇸 Spain
+- 🇱🇰 Sri Lanka
+- 🇸🇪 Sweden
+- 🇨🇭 Switzerland
+- 🇹🇭 Thailand
+- 🇹🇷 Turkey
+- 🇦🇪 United Arab Emirates
+- 🇺🇸 United States
+- 🇺🇿 Uzbekistan
+- 🇻🇦 Vatican City
+- 🇻🇳 Vietnam
 
-## 2023
+## Selected trips by year
 
-- Kazakhstan
-- Uzbekistan
-- USA
-- Goa, India
-- Ooty, TN, India
-- Turkey :sparkles:
-- Azerbaijan :car:
-- Germany
-- Austria
-- Liechtenstein
-- Switzerland
-- Luxembourg
-- Varkala, Kerala, India
-- Malaysia
-- Thailand
+### 2026
 
-## 2022
+Denmark, Sweden, Lithuania, Latvia, Estonia, Finland, Cambodia and Vietnam.
 
-- Belgium
-- Netherlands
-- Spain
-- France
+### 2025
 
-## 2019
+Czechia, Poland, Slovakia, Hungary, England, Scotland, Ireland, Japan, the Philippines and Oman.
 
-- USA
-- Spain
+### 2024
 
-## 2018
+Munnar (Kerala, India), Malta, Vatican City, San Marino, Italy, Monaco, France and Sri Lanka.
 
-- Singapore
-- Rishikesh, Uttarakhand, India
-- Shimla, Himachal Pradesh, India
+### 2023
+
+In India: Goa, Ooty (Tamil Nadu) and Varkala (Kerala).
+
+Abroad: Kazakhstan, Uzbekistan, Qatar, the United States, Turkey, Azerbaijan, Germany, Austria, Liechtenstein, Switzerland, Luxembourg, Malaysia and Thailand.
+
+### 2022
+
+Belgium, the Netherlands, Spain and France.
+
+### 2019
+
+The United States and Spain.
+
+### 2018
+
+Singapore, Rishikesh (Uttarakhand, India) and Shimla (Himachal Pradesh, India).

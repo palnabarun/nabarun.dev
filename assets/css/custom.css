@@ -275,6 +275,19 @@ main li + li {
   margin-top: 0.125rem;
 }
 
+#countries + ul {
+  columns: 4 10rem;
+  column-gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+#countries + ul li {
+  break-inside: avoid;
+  margin: 0;
+  padding-block: 0.125rem;
+}
+
 .selections {
   list-style: none;
   padding: 0;
