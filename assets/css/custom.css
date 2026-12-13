@@ -349,12 +349,25 @@ pre:focus-visible, pre .code-copy-btn:focus-visible {
 }
 
 /* Timeline Styles */
+.timeline-year {
+  border-top: 1px solid var(--line);
+}
+
+.timeline-year summary {
+  line-height: 1.45;
+  padding: 0.65rem 0;
+}
+
+.timeline-year summary:hover {
+  color: var(--accent);
+}
+
 .timeline {
   position: relative;
   list-style: none;
   padding-inline-start: 0;
   padding-top: 0.5em;
-  margin-top: 1rem;
+  margin-top: 0;
 }
 
 .timeline::after {

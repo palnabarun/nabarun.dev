@@ -6,8 +6,10 @@ date: 2025-01-06
 layout: "about"
 ---
 
-I'm Nabarun Pal, also known as `palnabarun` or `theonlynabarun`, a distributed systems engineer and open source contributor with a passion for building resilient infrastructure and fostering collaborative communities. Currently, I work on Kubernetes and cloud-native technologies, contributing to the ecosystem that powers modern distributed applications.
+I'm Nabarun, `palnabarun` on most of the internet. I'm a Principal Engineer at VMware by Broadcom.
 
-When I'm not deep in code or community discussions, you can find me planning [my next trip](/trips/), brewing [coffee](/pages/coffee/), tweaking [my homelab](/setup/homelab/), or exploring new [mechanical keyboards](/setup/keyboards/). I believe in the power of open source to democratize technology and create opportunities for everyone to contribute and learn.
+I started contributing to Kubernetes in 2019. Two months later I joined the release team as a shadow. By 2021 I was leading the 1.21 release.
 
-Browse my [talks, workshops and podcasts](/speaking/).
+These days I split my time between building Kubernetes distributions and helping people contribute to Kubernetes.
+
+Away from work, I'm usually planning [a trip](/trips/), making [coffee](/pages/coffee/) or tinkering with [keyboards](/setup/keyboards/) and [my homelab](/setup/homelab/).
