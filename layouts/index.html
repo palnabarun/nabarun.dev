@@ -1,0 +1,25 @@
+{{ define "main" }}
+  <p class="home-lead">{{ .Params.lead }}</p>
+  <p>{{ .Params.intro }}</p>
+  <div class="home-highlights">
+    {{ range .Params.highlights }}
+      <section>
+        <h2>{{ .heading }}</h2>
+        <ul>
+          {{ range .items }}
+            <li>{{ . | markdownify }}</li>
+          {{ end }}
+        </ul>
+        <a href="{{ .link }}">{{ .label }}</a>
+      </section>
+    {{ end }}
+  </div>
+  <div class="home-personal">
+    <div>{{ .RenderString .Params.desk }}</div>
+    <div>{{ .Content }}</div>
+  </div>
+  <div class="home-links">
+    {{ range .Site.Params.social }}<a href="{{ .link }}" rel="me">{{ .name }}</a>{{ end }}
+    <a href="/contact/">Contact</a>
+  </div>
+{{ end }}
